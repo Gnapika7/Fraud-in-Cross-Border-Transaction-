@@ -46,4 +46,4 @@ This project is intended for academic research and learning, demonstrating how q
 Quantum components are simulated and intended for experimental and educational use rather than production deployment.
 
 ## Author
-Konijeti Saranya
+Kunuku Gnapika
